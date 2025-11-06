@@ -1,0 +1,96 @@
+:root {
+  --primary-color: #0a2540;
+  --secondary-color: #a060d1;
+}
+
+.nav {
+  padding-block: 32px;
+}
+
+.nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+.navRight ul {
+  gap: 20px;
+}
+
+.nav ul li {
+  &:not(:last-child) {
+    padding-right: 40px;
+  }
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.signInButton {
+  border-radius: 20px;
+  padding: 6px 16px;
+  text-transform: capitalize;
+  color: #0a2540;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.contactSalesButton {
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+  padding: 6px 16px;
+  text-transform: capitalize;
+  background-color: white;
+  font-size: 15px;
+  align-items: center;
+  color: rgb(54, 12, 2) !important;
+  gap: 4px;
+}
+
+.dropdownWrapper {
+  position: absolute;
+  left: 0;
+  top: 80px;
+  background-color: white;
+  border-radius: 16px;
+  min-height: 500px;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.dropdownContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  padding: 20px;
+  transition: all 0.3s ease-in-out;
+}
+
+.dropdownSection {
+  flex: 1;
+}
+
+.dropdownMenu {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.dropdownMenuItemDesc {
+  color: #0a2540;
+  opacity: 0.6;
+}
